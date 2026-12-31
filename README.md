@@ -7,8 +7,9 @@ Tattoo design and symbolic linework, from readable silhouettes to stencil-orient
 ## Taxonomy map
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TD
+  subgraph BlackCanvas[" "]
   P["Black Temple · Tattoo Stencils"]
   P --> F0["Illustration / Canvas"]
   P --> F1["Tattoo Design"]
@@ -27,6 +28,8 @@ flowchart TD
   classDef result fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   classDef system fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   linkStyle default stroke:#FF2666,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 The branches show creative families. The two leaves illustrate variants of the first family, not the complete catalog.
@@ -34,8 +37,9 @@ The branches show creative families. The two leaves illustrate variants of the f
 ## How the planned workflow is organized
 
 ```mermaid
-%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart LR
+  subgraph BlackCanvas[" "]
   A[Project] --> B[Family & variant]
   B --> C[View & style]
   R[Optional reference image] --> D[Reference roles]
@@ -53,6 +57,8 @@ flowchart LR
   classDef result fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   classDef system fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   linkStyle default stroke:#FF2666,stroke-width:2px;
+  end
+  style BlackCanvas fill:#000000,stroke:#000000,filter:none;
 ```
 
 - **Text-to-image:** describe the creative intent and choose a family, variant, view and style.
