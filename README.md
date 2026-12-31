@@ -7,6 +7,7 @@ Tattoo design and symbolic linework, from readable silhouettes to stencil-orient
 ## Taxonomy map
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart TD
   P["Black Temple · Tattoo Stencils"]
   P --> F0["Illustration / Canvas"]
@@ -15,16 +16,16 @@ flowchart TD
   P --> F3["Technical Transfer"]
   F0 --> V1["Anatomical & Form Study"]
   F0 --> V2["Concept Sketch"]
-  classDef default fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   linkStyle default stroke:#FF2666,stroke-width:2px;
 ```
 
@@ -33,6 +34,7 @@ The branches show creative families. The two leaves illustrate variants of the f
 ## How the planned workflow is organized
 
 ```mermaid
+%%{init: {"theme":"base","look":"classic","themeVariables":{"darkMode":true,"background":"#000000","primaryColor":"transparent","secondaryColor":"transparent","tertiaryColor":"transparent","clusterBkg":"transparent","clusterBorder":"#555555","edgeLabelBackground":"#000000"},"themeCSS":"& { background-color:#000000 !important; } .node rect, .node polygon, .node path, .node circle, .cluster rect { fill:transparent !important; filter:none !important; box-shadow:none !important; } .node, .cluster, .edgePath path, .flowchart-link, .edgeLabel, .label { filter:none !important; box-shadow:none !important; } .edgeLabel, .edgeLabel rect, .edgeLabel span { background-color:transparent !important; fill:transparent !important; }"}}%%
 flowchart LR
   A[Project] --> B[Family & variant]
   B --> C[View & style]
@@ -40,16 +42,16 @@ flowchart LR
   C --> E[Prompt composition]
   D --> E
   E --> F[Text-to-image or image-to-image plan]
-  classDef default fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef hub fill:#151515,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px;
-  classDef agent fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef project fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef capability fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef department fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef tool fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef process fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef result fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
-  classDef system fill:#151515,stroke:#FF2666,color:#FF2666,stroke-width:2px;
+  classDef default fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef hub fill:transparent,stroke:#FFFFFF,color:#FFFFFF,stroke-width:2px,filter:none;
+  classDef agent fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef project fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef capability fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef department fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef tool fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef process fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef result fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
+  classDef system fill:transparent,stroke:#FF2666,color:#FF2666,stroke-width:2px,filter:none;
   linkStyle default stroke:#FF2666,stroke-width:2px;
 ```
 
@@ -64,4 +66,4 @@ This is a documentation-only preview. The taxonomy is subject to revision during
 
 ## Graph color convention
 
-Project accent: `#FF2666`. Graph nodes use a neutral dark surface, with the project accent on outlines, labels and arrows. Arrow labels and direction carry the relationship meaning. White is reserved for exceptional critical highlights; it is not a project color.
+Project accent: `#FF2666`. Graph nodes use transparent interiors on a black canvas, without shadows or glow, with the project accent on outlines, labels and arrows. Arrow labels and direction carry the relationship meaning. White is reserved for exceptional critical highlights; it is not a project color.
